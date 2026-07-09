@@ -3,7 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio | Apex Painting & Renovations LLC | Painter With 10+ Years of Experience</title>
+  <title>Get a Free Quote | Apex Painting & Renovations LLC | Painter With 10+ Years of Experience</title>
+  <!-- Favicon -->
+  <link rel="icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/pics/logo.png">
+
+  <!-- SEO Meta -->
+  <meta name="description" content="Apex Painting & Renovations LLC provides premium residential and commercial painting services in Utah. Interior, exterior, cabinet refinishing, and more.">
+  <meta name="keywords" content="painting contractor Utah, house painters Salt Lake UT, interior painting, exterior painting, Apex Painting. painter in Salt Lake, painter in Provo, painter in Lehi, ">
+
+  <!-- Open Graph (Facebook / iMessage / Discord previews) -->
+  <meta property="og:title" content="Apex Painting & Renovations LLC">
+  <meta property="og:description" content="Premium residential & commercial painting services in Utah. Clean, professional, and high-end results.">
+  <meta property="og:image" content="/pics/logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.apexpaintingrenovations.com/">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Apex Painting & Renovations LLC">
+  <meta name="twitter:description" content="Premium painting services in Utah. Interior, exterior, and cabinet refinishing.">
+  <meta name="twitter:image" content="/pics/logo.png">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,8 +44,8 @@
       theme: {
         extend: {
           colors: {
-            cream: '#FAF7F2',
-            warmwhite: '#F5F0E8',
+            cream: '#525252',
+            warmwhite: '#0D0D0D',
             sand: '#E8DFD0',
             gold: '#f4b32a',
             golddark: '#A67C42',
@@ -46,10 +66,10 @@
   </script>
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="font-body bg-cream text-charcoal antialiased">
+<body class="font-body bg-cream text-cream antialiased">
 
   <!-- Navigation -->
-  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-charcoal/70 backdrop-blur-md border-b border-white/10 transition-all duration-500">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16 sm:h-20">
         <a href="index.html" class="flex items-center gap-2 group">
@@ -57,36 +77,46 @@
             <img src="/pics/logo.png" alt="Apex Painting Logo" class="w-full h-full object-contain scale-110">
           </div>
           <div>
-            <span class="font-heading text-lg sm:text-xl font-semibold text-charcoal nav-logo-text">Apex Painting</span>
-            <span class="hidden sm:inline font-heading text-lg sm:text-xl font-light text-warmgray"> & Renovations LLC</span>
+            <span class="font-heading text-lg sm:text-xl font-semibold text-white n">Apex Painting</span>
+            <span class="hidden sm:inline font-heading text-lg sm:text-xl font-light     text-gold"> & Renovations LLC</span>
           </div>
         </a>
+
+        <!-- Desktop Nav -->
         <div class="hidden md:flex items-center gap-8">
-          <a href="index.html" class="text-warmgray hover:text-gold transition-colors text-sm font-medium tracking-wide uppercase">Home</a>
-          <a href="portfolio.html" class="text-gold text-sm font-medium tracking-wide uppercase border-b-2 border-gold pb-1">Portfolio</a>
-          <a href="about.html" class="text-warmgray hover:text-gold transition-colors text-sm font-medium tracking-wide uppercase">About</a>
-          <a href="index.html#contact" class="bg-gold hover:bg-golddark text-white px-6 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 hover:shadow-lg hover:shadow-gold/30 btn-shine">Get a Free Quote</a>
+          <a href="#services" class="nav-link     text-gray-300 hover:text-gold transition-colors text-sm font-medium tracking-wide uppercase">Services</a>
+          <a href="portfolio.html" class="nav-link     text-gray-300 hover:text-gold transition-colors text-sm font-medium tracking-wide uppercase">Portfolio</a>
+          <a href="about.html" class="nav-link     text-gray-300 hover:text-gold transition-colors text-sm font-medium tracking-wide uppercase">About</a>
+          <a href="#contact" class="bg-gold hover:bg-golddark text-white px-6 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 hover:shadow-lg hover:shadow-gold/30 btn-shine">Get a Free Quote</a>
+          <a href="tel:801-644-3255" class="ml-2 w-10 h-10 flex items-center justify-center rounded-full bg-charcoal text-white hover:bg-gold transition-all duration-300 hover:scale-110">
+            <i data-lucide="phone" class="w-4 h-4"></i>
+          </a>
         </div>
+
+        <!-- Mobile Nav: Phone Button and Menu Button -->
+        <a href="tel:801-644-3255" class="md:hidden mr-2 w-9 h-9 flex items-center justify-center rounded-full bg-charcoal text-white">
+          <i data-lucide="phone" class="w-4 h-4"></i>
+        </a>
         <button id="mobile-menu-btn" class="md:hidden flex flex-col gap-1.5 p-2 group" aria-label="Menu">
-          <span class="hamburger-line block w-6 h-0.5 bg-charcoal transition-all duration-300 origin-center"></span>
-          <span class="hamburger-line block w-6 h-0.5 bg-charcoal transition-all duration-300 origin-center"></span>
-          <span class="hamburger-line block w-4 h-0.5 bg-charcoal transition-all duration-300 origin-center group-hover:w-6"></span>
+          <span class="hamburger-line block w-6 h-0.5 bg-white transition-all duration-300 origin-center"></span>
+          <span class="hamburger-line block w-6 h-0.5 bg-white transition-all duration-300 origin-center"></span>
+          <span class="hamburger-line block w-4 h-0.5 bg-white transition-all duration-300 origin-center group-hover:w-6"></span>
         </button>
       </div>
     </div>
+
     <!-- Mobile Menu -->
     <div id="mobile-menu" class="md:hidden fixed inset-0 bg-cream/98 backdrop-blur-md z-40 flex flex-col items-center justify-center gap-8 opacity-0 pointer-events-none transition-all duration-500">
       <!-- Close Mobile Menu Button -->
       <button id="mobile-menu-close" class="absolute top-6 right-6 w-10 h-10 bg-white/60 hover:bg-white/80 rounded-full flex items-center justify-center transition-colors" aria-label="Close Menu">
-        <i data-lucide="x" class="w-6 h-6 text-charcoal"></i>
+        <i data-lucide="x" class="w-6 h-6 text-white drop-shadow-[0_6px_20px_rgba(0,0,0,0.9)]"></i>
       </button>
-      <a href="/index.html" class="mobile-nav-link text-2xl font-heading text-charcoal hover:text-gold transition-colors">Home</a>
-      <a href="portfolio.html" class="mobile-nav-link text-2xl font-heading text-charcoal hover:text-gold transition-colors">Portfolio</a>
-      <a href="about.html" class="mobile-nav-link text-2xl font-heading text-charcoal hover:text-gold transition-colors">About</a>
-      <a href="index.html#contact" class="mobile-nav-link text-2xl font-heading text-charcoal hover:text-gold transition-colors">Contact</a>
-      <a href="index.html#contact" class="mt-4 bg-gold hover:bg-golddark text-white px-8 py-3 rounded-full font-semibold transition-all duration-300 btn-shine">Get a Free Quote</a>
+      <a href="#services" class="mobile-nav-link text-2xl font-heading text-white hover:text-gold transition-colors drop-shadow-[0_6px_20px_rgba(0,0,0,0.8)]">Services</a>
+      <a href="portfolio.html" class="mobile-nav-link text-2xl font-heading text-white hover:text-gold transition-colors drop-shadow-[0_6px_20px_rgba(0,0,0,0.8)]">Portfolio</a>
+      <a href="about.html" class="mobile-nav-link text-2xl font-heading text-white hover:text-gold transition-colors drop-shadow-[0_6px_20px_rgba(0,0,0,0.8)]">About</a>
+      <a href="#contact" class="mobile-nav-link text-2xl font-heading text-white hover:text-gold transition-colors drop-shadow-[0_6px_20px_rgba(0,0,0,0.8)]">Contact</a>
+      <a href="#contact" class="mt-4 bg-gold hover:bg-golddark text-white px-8 py-3 rounded-full font-semibold transition-all duration-300 btn-shine drop-shadow-[0_8px_25px_rgba(0,0,0,0.8)]">Get a Free Quote</a>
     </div>
-  </nav>
   </nav>
 
   <!-- Hero Banner -->
@@ -98,21 +128,21 @@
           <i data-lucide="image" class="w-4 h-4"></i>
           Our Work
         </div>
-        <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 fade-up">Our Portfolio of <span class="text-gold italic">Transformations</span></h1>
-        <p class="text-warmgray text-lg sm:text-xl leading-relaxed fade-up">Every project tells a story. See how we've transformed homes and businesses across the metro area.</p>
+        <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 text-white fade-up">Our Portfolio of <span class="text-gold italic">Transformations</span></h1>
+        <p class=" text-lg sm:text-xl leading-relaxed text-gray-300 fade-up">Every project tells a story. See how we've transformed homes and businesses across the metro area.</p>
       </div>
     </div>
   </section>
 
   <!-- Filter Tabs -->
-  <section class="py-4 bg-white border-b border-charcoal/5 sticky top-16 sm:top-20 z-30">
+  <section class="py-4 bg-gray-700 border-b border-charcoal/5 sticky top-16 sm:top-20 z-30">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex gap-2 sm:gap-3 overflow-x-auto scrollbar-hide py-2" id="filter-tabs">
-        <button class="filter-tab active whitespace-nowrap px-4 sm:px-5 py-2 rounded-full text-sm font-medium transition-all duration-300" data-filter="all">All Projects</button>
-        <button class="filter-tab whitespace-nowrap px-4 sm:px-5 py-2 rounded-full text-sm font-medium transition-all duration-300" data-filter="residential-interior">Interior</button>
-        <button class="filter-tab whitespace-nowrap px-4 sm:px-5 py-2 rounded-full text-sm font-medium transition-all duration-300" data-filter="residential-exterior">Exterior</button>
-        <button class="filter-tab whitespace-nowrap px-4 sm:px-5 py-2 rounded-full text-sm font-medium transition-all duration-300" data-filter="cabinet">Cabinets</button>
-        <button class="filter-tab whitespace-nowrap px-4 sm:px-5 py-2 rounded-full text-sm font-medium transition-all duration-300" data-filter="consultation">Consultation</button>
+        <button class="filter-tab text-white active whitespace-nowrap px-4 sm:px-5 py-2 rounded-full text-sm font-medium transition-all duration-300" data-filter="all">All Projects</button>
+        <button class="filter-tab text-white  whitespace-nowrap px-4 sm:px-5 py-2 rounded-full text-sm font-medium transition-all duration-300" data-filter="residential-interior">Interior</button>
+        <button class="filter-tab text-white  whitespace-nowrap px-4 sm:px-5 py-2 rounded-full text-sm font-medium transition-all duration-300" data-filter="residential-exterior">Exterior</button>
+        <button class="filter-tab text-white  whitespace-nowrap px-4 sm:px-5 py-2 rounded-full text-sm font-medium transition-all duration-300" data-filter="cabinet">Cabinets</button>
+        <button class="filter-tab text-white  whitespace-nowrap px-4 sm:px-5 py-2 rounded-full text-sm font-medium transition-all duration-300" data-filter="consultation">Consultation</button>
       </div>
     </div>
   </section>
@@ -183,9 +213,9 @@
         <div>
           <h4 class="font-semibold text-white mb-4 text-sm uppercase tracking-wider">Contact</h4>
           <ul class="space-y-2 text-sm">
-            <li>(720) 831-1830</li>
+            <li> 801-644-3255</li>
             <li>apexpaintingrenovations@gmail.com</li>
-            <li>7015 S Kendall Blvd, <br> Littleton, CO 80128</li>
+            <li>1248 E 530 N, <br> American Fork, UT, 84003</li>
           </ul>
         </div>
       </div>
@@ -198,7 +228,7 @@
   </footer>
 
   <!-- Lightbox Modal -->
-  <div id="lightbox" class="fixed inset-0 z-[100] bg-charcoal/95 backdrop-blur-sm flex items-center justify-center p-4 opacity-0 pointer-events-none transition-all duration-300">
+  <div id="lightbox" class="fixed inset-0 z-[100] bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 opacity-0 pointer-events-none transition-all duration-300">
     <button id="lightbox-close" class="absolute top-4 right-4 sm:top-6 sm:right-6 w-10 h-10 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-colors z-10">
       <i data-lucide="x" class="w-6 h-6"></i>
     </button>

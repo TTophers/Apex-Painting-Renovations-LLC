@@ -4,6 +4,26 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About Us | Apex Painting & Renovations LLC | Painter With 10+ Years of Experience</title>
+  <!-- Favicon -->
+  <link rel="icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/pics/logo.png">
+
+  <!-- SEO Meta -->
+  <meta name="description" content="Apex Painting & Renovations LLC provides premium residential and commercial painting services in Utah. Interior, exterior, cabinet refinishing, and more.">
+  <meta name="keywords" content="painting contractor Utah, house painters Salt Lake Utah interior painting, exterior painting, Apex Painting. painter in Salt Lake, painter in Sandy, painter in Lehi, ">
+
+  <!-- Open Graph (Facebook / iMessage / Discord previews) -->
+  <meta property="og:title" content="Apex Painting & Renovations LLC">
+  <meta property="og:description" content="Premium residential & commercial painting services in Utah. Clean, professional, and high-end results.">
+  <meta property="og:image" content="/pics/logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.apexpaintingrenovations.com/">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Apex Painting & Renovations LLC">
+  <meta name="twitter:description" content="Premium painting services in Utah. Interior, exterior, and cabinet refinishing.">
+  <meta name="twitter:image" content="/pics/logo.png">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,8 +44,8 @@
       theme: {
         extend: {
           colors: {
-            cream: '#FAF7F2',
-            warmwhite: '#F5F0E8',
+            cream: '#525252',
+            warmwhite: '#0D0D0D',
             sand: '#E8DFD0',
             gold: '#f4b32a',
             golddark: '#A67C42',
@@ -46,10 +66,10 @@
   </script>
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="font-body bg-cream text-charcoal antialiased">
+<body class="font-body bg-cream text-cream antialiased">
 
   <!-- Navigation -->
-  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-charcoal/70 backdrop-blur-md border-b border-white/10 transition-all duration-500">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16 sm:h-20">
         <a href="index.html" class="flex items-center gap-2 group">
@@ -57,39 +77,50 @@
             <img src="/pics/logo.png" alt="Apex Painting Logo" class="w-full h-full object-contain scale-110">
           </div>
           <div>
-            <span class="font-heading text-lg sm:text-xl font-semibold text-charcoal nav-logo-text">Apex Painting</span>
-            <span class="hidden sm:inline font-heading text-lg sm:text-xl font-light text-warmgray"> & Renovations LLC</span>
+            <span class="font-heading text-lg sm:text-xl font-semibold text-white n">Apex Painting</span>
+            <span class="hidden sm:inline font-heading text-lg sm:text-xl font-light     text-gold"> & Renovations LLC</span>
           </div>
         </a>
+
+        <!-- Desktop Nav -->
         <div class="hidden md:flex items-center gap-8">
-          <a href="index.html" class="text-warmgray hover:text-gold transition-colors text-sm font-medium tracking-wide uppercase">Home</a>
-          <a href="portfolio.html" class="text-warmgray hover:text-gold transition-colors text-sm font-medium tracking-wide uppercase">Portfolio</a>
-          <a href="about.html" class="text-gold text-sm font-medium tracking-wide uppercase border-b-2 border-gold pb-1">About</a>
-          <a href="index.html#contact" class="bg-gold hover:bg-golddark text-white px-6 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 hover:shadow-lg hover:shadow-gold/30 btn-shine">Get a Free Quote</a>
+          <a href="/index.html#services" class="nav-link     text-gray-300 hover:text-gold transition-colors text-sm font-medium tracking-wide uppercase">Services</a>
+          <a href="portfolio.html" class="nav-link     text-gray-300 hover:text-gold transition-colors text-sm font-medium tracking-wide uppercase">Portfolio</a>
+          <a href="about.html" class="nav-link     text-gray-300 hover:text-gold transition-colors text-sm font-medium tracking-wide uppercase">About</a>
+          <a href="/index.html#contact" class="bg-gold hover:bg-golddark text-white px-6 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 hover:shadow-lg hover:shadow-gold/30 btn-shine">Get a Free Quote</a>
+          <a href="tel:801-644-3255" class="ml-2 w-10 h-10 flex items-center justify-center rounded-full bg-charcoal text-white hover:bg-gold transition-all duration-300 hover:scale-110">
+            <i data-lucide="phone" class="w-4 h-4"></i>
+          </a>
         </div>
+
+        <!-- Mobile Nav: Phone Button and Menu Button -->
+        <a href="tel:801-644-3255" class="md:hidden mr-2 w-9 h-9 flex items-center justify-center rounded-full bg-charcoal text-white">
+          <i data-lucide="phone" class="w-4 h-4"></i>
+        </a>
         <button id="mobile-menu-btn" class="md:hidden flex flex-col gap-1.5 p-2 group" aria-label="Menu">
-          <span class="hamburger-line block w-6 h-0.5 bg-charcoal transition-all duration-300 origin-center"></span>
-          <span class="hamburger-line block w-6 h-0.5 bg-charcoal transition-all duration-300 origin-center"></span>
-          <span class="hamburger-line block w-4 h-0.5 bg-charcoal transition-all duration-300 origin-center group-hover:w-6"></span>
+          <span class="hamburger-line block w-6 h-0.5 bg-white transition-all duration-300 origin-center"></span>
+          <span class="hamburger-line block w-6 h-0.5 bg-white transition-all duration-300 origin-center"></span>
+          <span class="hamburger-line block w-4 h-0.5 bg-white transition-all duration-300 origin-center group-hover:w-6"></span>
         </button>
       </div>
     </div>
+
     <!-- Mobile Menu -->
     <div id="mobile-menu" class="md:hidden fixed inset-0 bg-cream/98 backdrop-blur-md z-40 flex flex-col items-center justify-center gap-8 opacity-0 pointer-events-none transition-all duration-500">
       <!-- Close Mobile Menu Button -->
       <button id="mobile-menu-close" class="absolute top-6 right-6 w-10 h-10 bg-white/60 hover:bg-white/80 rounded-full flex items-center justify-center transition-colors" aria-label="Close Menu">
-        <i data-lucide="x" class="w-6 h-6 text-charcoal"></i>
+        <i data-lucide="x" class="w-6 h-6 text-white drop-shadow-[0_6px_20px_rgba(0,0,0,0.9)]"></i>
       </button>
-      <a href="/index.html" class="mobile-nav-link text-2xl font-heading text-charcoal hover:text-gold transition-colors">Home</a>
-      <a href="portfolio.html" class="mobile-nav-link text-2xl font-heading text-charcoal hover:text-gold transition-colors">Portfolio</a>
-      <a href="about.html" class="mobile-nav-link text-2xl font-heading text-charcoal hover:text-gold transition-colors">About</a>
-      <a href="index.html#contact" class="mobile-nav-link text-2xl font-heading text-charcoal hover:text-gold transition-colors">Contact</a>
-      <a href="index.html#contact" class="mt-4 bg-gold hover:bg-golddark text-white px-8 py-3 rounded-full font-semibold transition-all duration-300 btn-shine">Get a Free Quote</a>
+      <a href="#services" class="mobile-nav-link text-2xl font-heading text-white hover:text-gold transition-colors drop-shadow-[0_6px_20px_rgba(0,0,0,0.8)]">Services</a>
+      <a href="portfolio.html" class="mobile-nav-link text-2xl font-heading text-white hover:text-gold transition-colors drop-shadow-[0_6px_20px_rgba(0,0,0,0.8)]">Portfolio</a>
+      <a href="about.html" class="mobile-nav-link text-2xl font-heading text-white hover:text-gold transition-colors drop-shadow-[0_6px_20px_rgba(0,0,0,0.8)]">About</a>
+      <a href="#contact" class="mobile-nav-link text-2xl font-heading text-white hover:text-gold transition-colors drop-shadow-[0_6px_20px_rgba(0,0,0,0.8)]">Contact</a>
+      <a href="#contact" class="mt-4 bg-gold hover:bg-golddark text-white px-8 py-3 rounded-full font-semibold transition-all duration-300 btn-shine drop-shadow-[0_8px_25px_rgba(0,0,0,0.8)]">Get a Free Quote</a>
     </div>
   </nav>
 
   <!-- Hero Banner -->
-  <section class="pt-28 sm:pt-36 pb-16 sm:pb-24 bg-gradient-to-br from-cream via-warmwhite to-sand relative overflow-hidden">
+  <section class="pt-28 sm:pt-36 pb-16 sm:pb-24 bg-black relative overflow-hidden">
     <div class="absolute top-20 right-0 w-80 h-80 bg-gold/10 rounded-full blur-3xl"></div>
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto">
@@ -97,14 +128,14 @@
           <i data-lucide="users" class="w-4 h-4"></i>
           Our Story
         </div>
-        <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 fade-up">More Than Painters—<br><span class="text-gold italic">Artisans</span> of Your Space</h1>
-        <p class="text-warmgray text-lg sm:text-xl leading-relaxed fade-up">We believe a great paint job isn't just about color—it's about the care, precision, and pride behind every stroke.</p>
+        <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 text-white fade-up">More Than Painters—<br><span class="text-gold italic">Artisans</span> of Your Space</h1>
+        <p class="text-gray-300 text-lg sm:text-xl leading-relaxed fade-up">We believe a great paint job isn't just about color—it's about the care, precision, and pride behind every stroke.</p>
       </div>
     </div>
   </section>
 
   <!-- Our Story -->
-  <section class="py-16 sm:py-24 bg-white">
+  <section class="py-16 sm:py-24 bg-black">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
         <div class="relative fade-up">
@@ -118,10 +149,10 @@
         </div>
 
         <div class="fade-up" style="transition-delay: 0.1s">
-          <h2 class="font-heading text-3xl sm:text-4xl font-bold mb-6">From Humble Beginnings to <span class="text-gold italic">Trusted Leaders</span></h2>
-          <p class="text-warmgray leading-relaxed mb-4">Hi, I’m Hector! Founder of Apex Painting and Renovations. I believe that a fresh coat of paint can do more than just change a room—it can change how you feel about your home. I started my painting business to help homeowners in Littleton, Colorado turn their design visions into reality.</p>
-          <p class="text-warmgray leading-relaxed mb-4">Whether it’s a bold accent wall or a complete exterior refresh, I pride myself on clean lines, honest pricing, and always showing up on time. My goal is simple: to make the process stress-free for you and to leave your space looking better than I found it. I don’t just see a house; I see a home that deserves to look its absolute best.</p>
-          <p class="text-warmgray leading-relaxed">When I’m not behind a brush, you can usually find me in the mountains riding my bike, camping or hiking. I like working on my own DIY projects or watching the Denver Broncos play. Ready to give your space a new look? Let’s get to work!</p>
+          <h2 class="font-heading text-white text-3xl sm:text-4xl font-bold mb-6">From Humble Beginnings to <span class="text-gold italic">Trusted Leaders</span></h2>
+          <p class="text-gray-300 leading-relaxed mb-4">Hi, I’m Hector! Founder of Apex Painting and Renovations. I believe that a fresh coat of paint can do more than just change a room—it can change how you feel about your home. I started my painting business to help homeowners in Salt Lake, Utah turn their design visions into reality.</p>
+          <p class="text-gray-300 leading-relaxed mb-4">Whether it’s a bold accent wall or a complete exterior refresh, I pride myself on clean lines, honest pricing, and always showing up on time. My goal is simple: to make the process stress-free for you and to leave your space looking better than I found it. I don’t just see a house; I see a home that deserves to look its absolute best.</p>
+          <p class="text-gray-300 leading-relaxed">When I’m not behind a brush, you can usually find me in the mountains riding my bike, camping or hiking. I like working on my own DIY projects or watching the Salt Lake Broncos play. Ready to give your space a new look? Let’s get to work!</p>
         </div>
       </div>
     </div>
@@ -131,41 +162,41 @@
   <section class="py-16 sm:py-24 bg-cream">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-2xl mx-auto mb-16">
-        <h2 class="font-heading text-3xl sm:text-4xl font-bold mb-4 fade-up">What We <span class="text-gold italic">Stand For</span></h2>
-        <p class="text-warmgray text-lg fade-up">Our values aren't just words on a wall—they guide every decision and every brush stroke.</p>
+        <h2 class="font-heading text-3xl sm:text-4xl font-bold mb-4 text-white fade-up">What We <span class="text-gold italic">Stand For</span></h2>
+        <p class="text-gray-300 text-lg fade-up">Our values aren't just words on a wall—they guide every decision and every brush stroke.</p>
       </div>
 
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
-        <div class="bg-white rounded-2xl p-6 sm:p-8 text-center shadow-sm hover:shadow-md transition-shadow fade-up">
+        <div class="bg-white/5 rounded-2xl p-6 sm:p-8 text-center shadow-sm hover:shadow-md transition-shadow fade-up">
           <div class="w-16 h-16 bg-gold/10 rounded-2xl flex items-center justify-center mx-auto mb-5">
             <i data-lucide="gem" class="w-8 h-8 text-gold"></i>
           </div>
-          <h3 class="font-heading text-lg font-semibold mb-2">Quality First</h3>
-          <p class="text-warmgray text-sm leading-relaxed">We never cut corners. Premium paints, proper prep, and meticulous execution—every single time.</p>
+          <h3 class="font-heading text-lg font-semibold text-white mb-2">Quality First</h3>
+          <p class="text-gray-300 text-sm leading-relaxed">We never cut corners. Premium paints, proper prep, and meticulous execution—every single time.</p>
         </div>
 
-        <div class="bg-white rounded-2xl p-6 sm:p-8 text-center shadow-sm hover:shadow-md transition-shadow fade-up" style="transition-delay: 0.1s">
+        <div class="bg-white/5 rounded-2xl p-6 sm:p-8 text-center shadow-sm hover:shadow-md transition-shadow fade-up" style="transition-delay: 0.1s">
           <div class="w-16 h-16 bg-gold/10 rounded-2xl flex items-center justify-center mx-auto mb-5">
             <i data-lucide="handshake" class="w-8 h-8 text-gold"></i>
           </div>
-          <h3 class="font-heading text-lg font-semibold mb-2">Integrity</h3>
-          <p class="text-warmgray text-sm leading-relaxed">Honest quotes, transparent timelines, and straightforward communication. No surprises, ever.</p>
+          <h3 class="font-heading text-lg font-semibold text-white mb-2">Integrity</h3>
+          <p class="text-gray-300 text-sm leading-relaxed">Honest quotes, transparent timelines, and straightforward communication. No surprises, ever.</p>
         </div>
 
-        <div class="bg-white rounded-2xl p-6 sm:p-8 text-center shadow-sm hover:shadow-md transition-shadow fade-up" style="transition-delay: 0.2s">
+        <div class="bg-white/5 rounded-2xl p-6 sm:p-8 text-center shadow-sm hover:shadow-md transition-shadow fade-up" style="transition-delay: 0.2s">
           <div class="w-16 h-16 bg-gold/10 rounded-2xl flex items-center justify-center mx-auto mb-5">
             <i data-lucide="heart" class="w-8 h-8 text-gold"></i>
           </div>
-          <h3 class="font-heading text-lg font-semibold mb-2">Respect</h3>
-          <p class="text-warmgray text-sm leading-relaxed">Your home is your sanctuary. We treat every space with care—protecting surfaces and leaving no mess behind.</p>
+          <h3 class="font-heading text-lg font-semibold text-white mb-2">Respect</h3>
+          <p class="text-gray-300 text-sm leading-relaxed">Your home is your sanctuary. We treat every space with care—protecting surfaces and leaving no mess behind.</p>
         </div>
 
-        <div class="bg-white rounded-2xl p-6 sm:p-8 text-center shadow-sm hover:shadow-md transition-shadow fade-up" style="transition-delay: 0.3s">
+        <div class="bg-white/5 rounded-2xl p-6 sm:p-8 text-center shadow-sm hover:shadow-md transition-shadow fade-up" style="transition-delay: 0.3s">
           <div class="w-16 h-16 bg-gold/10 rounded-2xl flex items-center justify-center mx-auto mb-5">
             <i data-lucide="trophy" class="w-8 h-8 text-gold"></i>
           </div>
-          <h3 class="font-heading text-lg font-semibold mb-2">Excellence</h3>
-          <p class="text-warmgray text-sm leading-relaxed">We hold ourselves to the highest standards. If it's not perfect, we redo it—at no extra cost.</p>
+          <h3 class="font-heading text-lg font-semibold text-white mb-2">Excellence</h3>
+          <p class="text-gray-300 text-sm leading-relaxed">We hold ourselves to the highest standards. If it's not perfect, we redo it—at no extra cost.</p>
         </div>
       </div>
     </div>
@@ -175,49 +206,49 @@
 
 
   <!-- Our Process -->
-  <section class="py-16 sm:py-24 bg-white">
+  <section class="py-16 sm:py-24 bg-black">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-2xl mx-auto mb-16">
         <div class="inline-flex items-center gap-2 bg-gold/10 text-gold px-4 py-2 rounded-full text-sm font-medium mb-4 fade-up">
           <i data-lucide="list-checks" class="w-4 h-4"></i>
           Our Process
         </div>
-        <h2 class="font-heading text-3xl sm:text-4xl font-bold mb-4 fade-up">How We <span class="text-gold italic">Work</span></h2>
-        <p class="text-warmgray text-lg fade-up">A clear, stress-free process from first call to final walkthrough.</p>
+        <h2 class="font-heading text-3xl sm:text-4xl font-bold mb-4 text-white fade-up">How We <span class="text-gold italic">Work</span></h2>
+        <p class="text-gray-300 text-lg fade-up">A clear, stress-free process from first call to final walkthrough.</p>
       </div>
 
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
         <div class="relative fade-up">
-          <div class="text-6xl font-heading font-bold text-gold/15 mb-2">01</div>
-          <h3 class="font-heading text-xl font-semibold mb-3">Free Consultation</h3>
-          <p class="text-warmgray text-sm leading-relaxed">We visit your property, discuss your vision, and provide a detailed, no-obligation quote—usually within 24 hours.</p>
+          <div class="text-6xl font-heading font-bold text-gold mb-2">01</div>
+          <h3 class="font-heading text-xl font-semibold text-white mb-3">Free Consultation</h3>
+          <p class="text-gray-300 text-sm leading-relaxed">We visit your property, discuss your vision, and provide a detailed, no-obligation quote—usually within 24 hours.</p>
           <div class="hidden lg:block absolute top-8 right-0 translate-x-1/2 text-gold/30">
             <i data-lucide="arrow-right" class="w-8 h-8"></i>
           </div>
         </div>
 
         <div class="relative fade-up" style="transition-delay: 0.1s">
-          <div class="text-6xl font-heading font-bold text-gold/15 mb-2">02</div>
-          <h3 class="font-heading text-xl font-semibold mb-3">Color & Planning</h3>
-          <p class="text-warmgray text-sm leading-relaxed">Our color consultants help you select the perfect palette. We finalize the timeline and prep schedule together.</p>
+          <div class="text-6xl font-heading font-bold text-gold/80 mb-2">02</div>
+          <h3 class="font-heading text-xl font-semibold text-white mb-3">Color & Planning</h3>
+          <p class="text-gray-300 text-sm leading-relaxed">Our color consultants help you select the perfect palette. We finalize the timeline and prep schedule together.</p>
           <div class="hidden lg:block absolute top-8 right-0 translate-x-1/2 text-gold/30">
             <i data-lucide="arrow-right" class="w-8 h-8"></i>
           </div>
         </div>
 
         <div class="relative fade-up" style="transition-delay: 0.2s">
-          <div class="text-6xl font-heading font-bold text-gold/15 mb-2">03</div>
-          <h3 class="font-heading text-xl font-semibold mb-3">Expert Execution</h3>
-          <p class="text-warmgray text-sm leading-relaxed">Our skilled team handles everything—prep, paint, and cleanup. We protect your space and work efficiently.</p>
+          <div class="text-6xl font-heading font-bold text-gold/60 mb-2">03</div>
+          <h3 class="font-heading text-xl font-semibold text-white mb-3">Expert Execution</h3>
+          <p class="text-gray-300 text-sm leading-relaxed">Our skilled team handles everything—prep, paint, and cleanup. We protect your space and work efficiently.</p>
           <div class="hidden lg:block absolute top-8 right-0 translate-x-1/2 text-gold/30">
             <i data-lucide="arrow-right" class="w-8 h-8"></i>
           </div>
         </div>
 
         <div class="fade-up" style="transition-delay: 0.3s">
-          <div class="text-6xl font-heading font-bold text-gold/15 mb-2">04</div>
-          <h3 class="font-heading text-xl font-semibold mb-3">Final Walkthrough</h3>
-          <p class="text-warmgray text-sm leading-relaxed">We walk through together to ensure every detail meets your approval. If anything needs touch-up, we handle it on the spot.</p>
+          <div class="text-6xl font-heading font-bold text-gold/50 mb-2">04</div>
+          <h3 class="font-heading text-xl font-semibold text-white mb-3">Final Walkthrough</h3>
+          <p class="text-gray-300 text-sm leading-relaxed">We walk through together to ensure every detail meets your approval. If anything needs touch-up, we handle it on the spot.</p>
         </div>
       </div>
     </div>
@@ -266,7 +297,7 @@
   </section>
 
   <!-- Certifications & Guarantees -->
-  <section class="py-16 sm:py-24 bg-charcoal text-white">
+  <section class="py-16 sm:py-24 bg-black text-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-2xl mx-auto mb-16">
         <h2 class="font-heading text-3xl sm:text-4xl font-bold mb-4 fade-up">Why Trust <span class="text-gold italic">Apex?</span></h2>
@@ -277,7 +308,7 @@
           <div class="w-16 h-16 bg-gold/20 rounded-2xl flex items-center justify-center mx-auto mb-4">
             <i data-lucide="shield-check" class="w-8 h-8 text-gold"></i>
           </div>
-          <h3 class="font-heading text-lg font-semibold mb-2">... Insurance</h3>
+          <h3 class="font-heading text-lg font-semibold mb-2">$2M Insurance</h3>
           <p class="text-white/60 text-sm leading-relaxed">Fully insured for your protection. You can rest easy knowing you're covered.</p>
         </div>
 
@@ -285,8 +316,8 @@
           <div class="w-16 h-16 bg-gold/20 rounded-2xl flex items-center justify-center mx-auto mb-4">
             <i data-lucide="award" class="w-8 h-8 text-gold"></i>
           </div>
-          <h3 class="font-heading text-lg font-semibold mb-2">... Warranty</h3>
-          <p class="text-white/60 text-sm leading-relaxed">Our work is guaranteed for ... years. If there's a problem, we fix it free of charge.</p>
+          <h3 class="font-heading text-lg font-semibold mb-2">Premium Paints</h3>
+          <p class="text-white/60 text-sm leading-relaxed">We care how our work looks years down the line, so we dont skip out on Quality.</p>
         </div>
 
         <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 sm:p-8 text-center sm:col-span-2 lg:col-span-1 fade-up" style="transition-delay: 0.2s">
@@ -352,9 +383,9 @@
         <div>
           <h4 class="font-semibold text-white mb-4 text-sm uppercase tracking-wider">Contact</h4>
           <ul class="space-y-2 text-sm">
-            <li>(720) 831-1830</li>
+            <li> 801-644-3255</li>
             <li>apexpaintingrenovations@gmail.com</li>
-            <li>7015 S Kendall Blvd, <br> Littleton, CO 80128</li>
+            <li>1248 E 530 N, <br> American Fork, UT, 84003</li>
           </ul>
         </div>
       </div>
